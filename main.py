@@ -5,6 +5,7 @@ from pydantic import BaseModel
 from fastapi.responses import HTMLResponse
 from typing import Optional
 
+
 app = FastAPI()
 
 # Configuração do Banco (Permite sobrescrever via variável de ambiente para testes)
